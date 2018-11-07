@@ -1,5 +1,7 @@
 ## Command line options for Wavelet
 
+If both command line options and a configuration file is used, the command line options override the settings found in the configuration file.
+
 ```
 $ ./wavelet -h
 NAME:
