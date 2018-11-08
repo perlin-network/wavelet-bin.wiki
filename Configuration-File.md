@@ -1,7 +1,7 @@
 The Wavelet binary also takes in a configuration file in [toml](https://github.com/toml-lang/toml) format. The following is a sample configuration file.
 
 ```toml
-title = "wavelet  sample configuration file"
+title = "wavelet sample configuration file"
 
 port = 3000
 host = "localhost"
