@@ -21,7 +21,7 @@ port = 9000
 private_key_files = "wallets.txt"
 ```
 
-The configuration parameters are the same as the command line arguments. The list of settings is below with descriptions and examples.
+The configuration parameters are the same as the command line arguments, with the command line arguments taking precedence over the configuration parameters. The list of settings is below with descriptions and examples.
 
 ## General Settings
 
