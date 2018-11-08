@@ -33,13 +33,13 @@ Wavelet addresses this incentive system in a particularly novel way by making us
 To illustrate how this system works, firstly, let's denote a transaction T that has just been accepted by the network.
 
 Then:
-1. We grab transaction T's ancestors for the last K_v depths (K_v is tentatively set to 5).
+1. We grab transaction T's ancestors for the last Kᵥ depths (Kᵥ is tentatively set to 5).
 2. We filter out all ancestral transactions that are from the same sender as T.
 3. If there are no transactions left, we do not deduct any transaction fee or reward any validators.
 4. We grab a list of all transaction senders from the list of filtered ancestral transactions we obtained.
 6. We make use of BLAKE-2b and hash together the list of filtered transactions IDs to construct an entropy source E in selecting a validator to reward.
 7. We grab the last 16 bits of E as some threshold value X'.
-8. We model a weighted uniform distribution by a random variable X, and select whichever validator has a weight X >= X' as a reward recipient.
+8. We model a weighted uniform distribution by a random variable X, and select whichever validator has a weight X ≥ X' as a reward recipient.
 9. We transfer transaction fees from T's sender to said validator reward recipient.
 
 Assessing this incentive mechanism, we notice that:
