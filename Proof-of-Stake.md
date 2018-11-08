@@ -48,6 +48,8 @@ Assessing this incentive mechanism, we notice that:
 2. It is difficult for users to selectively build transactions on top of certain graph paths to enforce a Sybil attack where they can easily be refunded their transaction fee.
 3. Validators willingly voting positively for malicious transactions will not in the eyes of honest validators attain any validator reward.
 
+## Disclaimer
 
+This page is still a work-in-progress; if any questions about said mechanism comes into mind, please do open a Github issue.
 
 
